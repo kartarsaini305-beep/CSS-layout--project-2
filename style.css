@@ -1,0 +1,85 @@
+:root{
+    --primary-color:rgb(75, 60, 40);
+    --sec-color:rgb(222, 178, 17);
+    --font-color:rgb(16, 10, 10);
+    --border-color:black;
+}
+body{
+    background-color: rgb(238, 187, 111);
+    margin: 0px;
+    padding: 0px;
+}
+img{width: 100px;
+padding: 5px;
+margin-left: 20px;}
+header{position: sticky;
+top: 10px;}
+nav{
+    margin-top: 20px;
+    display: flex;
+    background-color: var(--primary-color);
+    border: 2px solid var(--border-color);
+    border-radius: 20px;
+    height: 40px;
+    align-items: center;
+}
+ul{display: flex;
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    margin-left: 220px;
+    padding: 5px;
+    color: var(--font-color);
+    background-color: var(--sec-color);
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+}
+a:hover{background-color: red;}
+body::selection{color: rgb(43, 48, 190);}
+section{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+#a{display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 1200px;
+height: 600px;
+background-color: var(--primary-color);}
+#l{height: 500px;
+    width: 550px;
+    background-color: var(--sec-color);
+}
+#r{height: 500px;
+    width: 550px;
+    background-color: var(--sec-color);
+}
+#b{display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+width: 1000px;
+background-color: var(--sec-color);
+border: 2px solid var(--border-color);
+border-radius: 60px;}
+#footer{
+    margin-top: 30px;
+    height: 50px;
+    width: 100vw;
+    background-color:white ;
+    padding-left: 30px;
+    padding-top: 20px;
+}
+#round{
+    position: fixed;
+    bottom: 40px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    background-image: url("morskie-oko-tatry.jpg");
+    background-size: cover;
+}
